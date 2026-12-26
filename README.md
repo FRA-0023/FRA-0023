@@ -13,9 +13,9 @@ I'm a Data Strategist and Data Science Master's student. I try to understand whe
 
 ### 🏗️ Background & Focus
 
-- 🎓 Graduated in **Economics and Digital Firm**. My thesis, *"The Economics of Antifragility: Navigating the High-Tech Market Paradox in the Age of AI"*, isn't meant to stay on a shelf. It serves as my base framework for building resilient antifragile architectures and startup ideations.
-- 💻 **What I'm building:** I focus on causal inference, edge-AI applications, and containerized automation. I spend my time bridging the gap between complex statistical models and high-impact business positioning.
-- 🎯 **The Goal:** To unite the engineering of value creation with strategic communication. Giving concrete, programmatic form to what otherwise seems merely complex.
+- 🎓 Graduated in **Economics and Digital Firm**. My thesis, *"The Economics of Antifragility: Navigating the High-Tech Market Paradox in the Age of AI"*, serves as my base framework for building resilient architectures and startup ideations.
+- 💻 **What I'm building:** causal inference, local-first AI agents, and containerized automation. I bridge complex statistical models with practical business positioning.
+- 🎯 **The Goal:** unite value-creation engineering with strategic communication, giving concrete programmatic form to complex problems.
 
 <br />
 
@@ -38,25 +38,53 @@ I'm a Data Strategist and Data Science Master's student. I try to understand whe
 
 ---
 
-### ⚡ Featured Systems & Core Engines
+### ⚡ AI Systems & Local-First Tools
+
+- **[ATENA](https://github.com/FRA-0023/ATENA)**  
+  *Local-first Decision Ledger with built-in hybrid RAG for Obsidian vaults and AI agents. Tracks assumptions, actions, and post-mortems over a typed Markdown knowledge graph with freshness audits.*
 
 - **[Data Factory OS](https://github.com/FRA-0023/Data_Factory)**  
-  *Strict architectural decoupling of deterministic econometric computation (pure Python) from strategic executive synthesis (LLM), eliminating mathematical hallucinations.*
-
-- **[Bayesian Commercial Decision Engine](https://github.com/FRA-0023/Bayesian-Marketing-Engine)**  
-  *Four-tier quantitative marketing suite: Google Meridian Bayesian MMM, SHAP explainability, BG/NBD Customer Lifetime Value, and distributed Apache Spark churn pipelines.*
-
-- **[PHD Prof](https://github.com/FRA-0023/PHD_Prof)**  
-  *Crash-only document ETL pipeline extracting 300 DPI figures, LaTeX proofs, and speaker notes into structured Notion study chapters with SHA-256 cryptographic idempotency.*
-
-- **[Economic Structural Resilience in OECD Countries](https://github.com/FRA-0023/Economic_Structural_Resilience_in_OECD_Countries)**  
-  *Macroeconomic shock resilience evaluated via Partial Order Theory (POSet) and discrete math, eliminating arbitrary index weighting.*
-
-- **[Applied Causal Inference](https://github.com/FRA-0023/Applied-Causal-Inference)**  
-  *Applied causal inference framework across DAGs, d-separation, Structural Causal Models, and Meta-Learners (S/T/X) to isolate true policy treatment effects beyond passive correlation.*
+  *Strict decoupling of deterministic econometric computation (pure Python) from strategic executive synthesis (LLM), eliminating mathematical hallucinations.*
 
 - **[Newsletter Intelligence Engine](https://github.com/FRA-0023/Newsletter_Reader)**  
-  *Headless multi-domain intelligence engine: IMAP ingestion, single-pass Gemini structured inference into Notion, and real-time executive memo dispatch with 0 MB idle RAM footprint.*
+  *Headless multi-domain intelligence engine: IMAP ingestion, single-pass Gemini structured inference into Notion, real-time 3-bullet executive memos, and daily briefings.*
+
+- **[PHD Prof](https://github.com/FRA-0023/PHD_Prof)**  
+  *Zero-touch ETL turning 100+ academic slides into structured Notion study chapters with 300 DPI figures, LaTeX proofs, speaker notes, and SHA-256 idempotency.*
+
+- **[Finance Tracker](https://github.com/FRA-0023/Finance_Tracker)**  
+  *Offline-first personal finance OS (Hexagonal Architecture, Python, SQLite WAL, AES-256-GCM) with FIFO debt reconciliation and Streamlit analytics.*
+
+- **[Whisper Dictation CUDA](https://github.com/FRA-0023/Whisper_Dictation_CUDA)**  
+  *Ultra-low latency (<50ms) offline CUDA speech-to-text dictation daemon for Windows using faster-whisper.*
+
+- **[FinSight AI](https://github.com/FRA-0023/finsight-ai)**  
+  *Financial intelligence and decision engine for SME credit assessment combining deterministic scoring, RAG-grounded evidence, and scenario simulation.*
+
+- **[Travel Finder](https://github.com/FRA-0023/Travel_Finder)**  
+  *Deterministic multi-date flight and travel arbitrage engine (FastAPI, Redis AOF, Docker) with direct carrier deep-links and API quota guards.*
+
+---
+
+### 📊 Econometrics, Causal Inference & Research
+
+- **[Applied Causal Inference](https://github.com/FRA-0023/Applied-Causal-Inference)**  
+  *DAGs, d-separation, Structural Causal Models, and Meta-Learners (S/T/X) to isolate policy treatment effects beyond passive correlation.*
+
+- **[Economic Structural Resilience in OECD Countries](https://github.com/FRA-0023/Economic_Structural_Resilience_in_OECD_Countries)**  
+  *Macroeconomic shock resilience modeling (2008 & COVID-19) via Partial Order Theory (POSet) using discrete math.*
+
+- **[Macroeconomic Uncertainty Shocks](https://github.com/FRA-0023/Macroeconomic_Uncertainty_Shocks_Econometrics)**  
+  *Transmission of US uncertainty shocks (1960-2025): reproducible R pipelines across ARMA, ADL, cointegration, SVAR-IV, and Local Projections.*
+
+- **[Cross-Country Growth Econometrics](https://github.com/FRA-0023/Cross_Country_Growth_Econometrics)**  
+  *Cross-country OLS growth econometrics (1995-2023) across 96 economies: General-to-Specific specification, diagnostics, and reproducible Python pipeline.*
+
+- **[The Economics of Antifragility](https://github.com/FRA-0023/L_economia_dell_Antifragilita)**  
+  *Empirical R study on 2025 tech salary dynamics, AI disruption, and career antifragility modeling.*
+
+- **[Sentiment Analysis Benchmark](https://github.com/FRA-0023/Sentiment_Analysis_Task)**  
+  *Two-stage benchmark (R EDA + Python Classical ML vs. BERT/RoBERTa/DistilBERT) with reproducible pipelines and full research report.*
 
 <br />
 
